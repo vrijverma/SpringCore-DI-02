@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+    <!--bean definition shere-->
+
+<!--    Bean scope -->
+<!--    There are four types of Bean Scope
+        1. Singleton : class has only single object (no matter how many times we create object ) default of bean scope
+        2. Prototype :
+        3. Request :
+        4. Session :
+-->
+
+    <bean id="android" class="org.example.Android" ></bean>
+    <bean id="ios" class="org.example.IOS" ></bean>
+    <bean id="smartphone" class="org.example.Smartphone">
+        <constructor-arg name="operatingSystem" ref="android"> </constructor-arg>
+    </bean>
+</beans>
